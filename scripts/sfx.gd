@@ -49,15 +49,8 @@ func _ready() -> void:
 		players.append(p)
 	music = AudioStreamPlayer.new()
 	add_child(music)
-	var m = null
-	for f in ["music.mp3", "music.ogg"]:
-		if ResourceLoader.exists(A + f):
-			m = load(A + f)
-			break
-	if m:
-		m.loop = true
-		music.stream = m
-	music.volume_db = -13.0
+	music.stream = load(A + "music.mp3")
+	music.volume_db = -17.0
 
 
 func _free_player() -> AudioStreamPlayer:

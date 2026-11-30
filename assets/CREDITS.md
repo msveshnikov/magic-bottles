@@ -13,8 +13,7 @@
 
 ## Music
 
-`music.ogg` — "A Midnight's Dream" by Tsorthan Grove, [OpenGameArt](https://opengameart.org/content/a-midnights-dream), CC0.
-(An original Suno soundtrack "Magic Bottles" was generated for the game; it replaces this file as `music.mp3` once downloaded.)
+`music.mp3` — “Café Groove” by Max S., generated with Suno and provided by the project owner.
 
 ## Fonts
 
